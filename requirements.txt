@@ -1,4 +1,4 @@
-numpy
-matplotlib
-qiskit
-jupyter
+numpy>=1.21.0
+matplotlib>=3.4.0
+scipy>=1.7.0
+jupyter>=1.0.0
